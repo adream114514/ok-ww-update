@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-07T03:11:42+00:00",
+  "checked_at": "2026-12-09T10:03:59+00:00",
   "upstream": "https://github.com/ok-oldking/ok-ww-update.git",
   "built": [
-    "v3.8.21"
+    "v3.8.22-beta.1"
   ],
   "failed": [],
-  "latest": "v3.8.21"
+  "latest": "v3.8.22-beta.1"
 }
